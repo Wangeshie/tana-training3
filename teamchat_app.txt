@@ -1,0 +1,74 @@
+2025-07-28 10:00:01 INFO [USER_ACTIVITY] user=sarah.jones@tufin.com action=message channel=general msg_len=50
+2025-07-28 10:00:03 INFO [FILE_TRANSFER] user=michael@tufin.com file=project_plan.pdf size=2MB duration=3s
+2025-07-28 10:00:05 INFO [USER_ACTIVITY] user=michael@tufin.com action=call_started call_id=c1001
+2025-07-28 10:00:07 INFO [FILE_TRANSFER] user=alice.smith@tufin.com file=marketing_deck_v1.pptx size=15MB duration=22s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:00:09 INFO [USER_ACTIVITY] user=david.lee@tufin.com action=message channel=design msg_len=80
+2025-07-28 10:00:11 INFO [FILE_TRANSFER] user=robert.green@tufin.com file=meeting_notes.docx size=0.5MB duration=1s
+2025-07-28 10:00:13 WARN [SYSTEM] API_CALL_SLOW endpoint=/messages/send duration=5s
+2025-07-28 10:00:15 INFO [USER_ACTIVITY] user=emily.brown@tufin.com action=message channel=sales msg_len=120
+2025-07-28 10:00:17 INFO [FILE_TRANSFER] user=michael@tufin.com file=quarterly_report.xlsx size=8MB duration=18s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:00:19 INFO [USER_ACTIVITY] user=sophia.white@tufin.com action=call_ended call_id=c1001 duration=14s
+2025-07-28 10:00:21 INFO [FILE_TRANSFER] user=alice.smith@tufin.com file=large_video_ad.mp4 size=50MB duration=45s **PERFORMANCE_CRITICAL: File transfer extremely slow**
+2025-07-28 10:00:23 INFO [USER_ACTIVITY] user=chris.taylor@tufin.com action=message channel=support msg_len=30
+2025-07-28 10:00:25 INFO [FILE_TRANSFER] user=daniel.king@tufin.com file=team_budget.csv size=1MB duration=2s
+2025-07-28 10:00:27 ERROR [FILE_TRANSFER] user=sarah.jones@tufin.com file=client_pitch.pdf size=10MB error=ConnectionLost
+2025-07-28 10:00:29 INFO [USER_ACTIVITY] user=olivia.davis@tufin.com action=message channel=general msg_len=65
+2025-07-28 10:00:31 INFO [FILE_TRANSFER] user=michael@tufin.com file=feature_roadmap.pptx size=7MB duration=9s
+2025-07-28 10:00:33 INFO [USER_ACTIVITY] user=alice.smith@tufin.com action=message channel=marketing msg_len=90
+2025-07-28 10:00:35 INFO [FILE_TRANSFER] user=robert.green@tufin.com file=data_analysis.zip size=30MB duration=35s **PERFORMANCE_CRITICAL: File transfer extremely slow**
+2025-07-28 10:00:37 INFO [USER_ACTIVITY] user=john.doe@tufin.com action=call_started call_id=c1002
+2025-07-28 10:00:39 INFO [FILE_TRANSFER] user=emily.brown@tufin.com file=product_launch_images.zip size=25MB duration=28s **PERFORMANCE_CRITICAL: File transfer extremely slow**
+2025-07-28 10:00:41 INFO [USER_ACTIVITY] user=michael@tufin.com action=message channel=devs msg_len=40
+2025-07-28 10:00:43 INFO [FILE_TRANSFER] user=sophia.white@tufin.com file=dev_docs.tar.gz size=18MB duration=19s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:00:45 INFO [USER_ACTIVITY] user=chris.taylor@tufin.com action=call_ended call_id=c1002 duration=6s
+2025-07-28 10:00:47 INFO [FILE_TRANSFER] user=david.lee@tufin.com file=small_file.txt size=0.1MB duration=0.5s
+2025-07-28 10:00:49 INFO [USER_ACTIVITY] user=alice.smith@tufin.com action=call_started call_id=c1003
+2025-07-28 10:00:51 INFO [FILE_TRANSFER] user=daniel.king@tufin.com file=compliance_report.pdf size=6MB duration=8s
+2025-07-28 10:00:53 INFO [USER_ACTIVITY] user=sarah.jones@tufin.com action=message channel=general msg_len=70
+2025-07-28 10:00:55 INFO [FILE_TRANSFER] user=olivia.davis@tufin.com file=vendor_agreement.doc size=0.8MB duration=1s
+2025-07-28 10:00:57 INFO [USER_ACTIVITY] user=michael@tufin.com action=call_ended call_id=c1003 duration=32s **WARNING: Long call duration**
+2025-07-28 10:00:59 INFO [FILE_TRANSFER] user=alice.smith@tufin.com file=event_planning.pptx size=12MB duration=15s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:01:01 INFO [USER_ACTIVITY] user=robert.green@tufin.com action=message channel=marketing msg_len=150
+2025-07-28 10:01:03 INFO [FILE_TRANSFER] user=john.doe@tufin.com file=sales_forecast.xlsx size=5MB duration=6s
+2025-07-28 10:01:05 INFO [USER_ACTIVITY] user=emily.brown@tufin.com action=message channel=sales msg_len=20
+2025-07-28 10:01:07 INFO [FILE_TRANSFER] user=michael@tufin.com file=new_feature_mockups.zip size=40MB duration=40s **PERFORMANCE_CRITICAL: File transfer extremely slow**
+2025-07-28 10:01:09 INFO [USER_ACTIVITY] user=sophia.white@tufin.com action=message channel=general msg_len=55
+2025-07-28 10:01:11 INFO [FILE_TRANSFER] user=chris.taylor@tufin.com file=meeting_recap.txt size=0.3MB duration=0.8s
+2025-07-28 10:01:13 INFO [USER_ACTIVITY] user=david.lee@tufin.com action=call_started call_id=c1004
+2025-07-28 10:01:15 INFO [FILE_TRANSFER] user=alice.smith@tufin.com file=client_presentation.pdf size=20MB duration=25s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:01:17 INFO [USER_ACTIVITY] user=daniel.king@tufin.com action=message channel=design msg_len=75
+2025-07-28 10:01:19 INFO [FILE_TRANSFER] user=sarah.jones@tufin.com file=training_manual.pdf size=10MB duration=12s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:01:21 INFO [USER_ACTIVITY] user=olivia.davis@tufin.com action=call_ended call_id=c1004 duration=10s
+2025-07-28 10:01:23 INFO [FILE_TRANSFER] user=michael@tufin.com file=legal_document.docx size=1MB duration=1.5s
+2025-07-28 10:01:25 INFO [USER_ACTIVITY] user=robert.green@tufin.com action=message channel=sales msg_len=110
+2025-07-28 10:01:27 INFO [FILE_TRANSFER] user=john.doe@tufin.com file=app_updates.zip size=18MB duration=20s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:01:29 INFO [USER_ACTIVITY] user=emily.brown@tufin.com action=message channel=general msg_len=45
+2025-07-28 10:01:31 INFO [FILE_TRANSFER] user=sophia.white@tufin.com file=marketing_campaign_data.csv size=3MB duration=4s
+2025-07-28 10:01:33 INFO [USER_ACTIVITY] user=chris.taylor@tufin.com action=call_started call_id=c1005
+2025-07-28 10:01:35 INFO [FILE_TRANSFER] user=david.lee@tufin.com file=onboarding_guide.pdf size=2MB duration=2.5s
+2025-07-28 10:01:37 INFO [USER_ACTIVITY] user=daniel.king@tufin.com action=message channel=support msg_len=85
+2025-07-28 10:01:39 INFO [FILE_TRANSFER] user=sarah.jones@tufin.com file=quarterly_review.pptx size=10MB duration=14s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:01:41 INFO [USER_ACTIVITY] user=olivia.davis@tufin.com action=call_ended call_id=c1005 duration=8s
+2025-07-28 10:01:43 INFO [FILE_TRANSFER] user=michael@tufin.com file=team_photos.zip size=12MB duration=16s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:01:45 INFO [USER_ACTIVITY] user=robert.green@tufin.com action=message channel=general msg_len=35
+2025-07-28 10:01:47 INFO [FILE_TRANSFER] user=john.doe@tufin.com file=client_feedback.xlsx size=0.9MB duration=1s
+2025-07-28 10:01:49 INFO [USER_ACTIVITY] user=emily.brown@tufin.com action=message channel=marketing msg_len=60
+2025-07-28 10:01:51 INFO [FILE_TRANSFER] user=sophia.white@tufin.com file=api_spec.json size=0.2MB duration=0.7s
+2025-07-28 10:01:53 INFO [USER_ACTIVITY] user=chris.taylor@tufin.com action=message channel=sales msg_len=95
+2025-07-28 10:01:55 INFO [FILE_TRANSFER] user=david.lee@tufin.com file=yearly_summary.pdf size=4MB duration=5s
+2025-07-28 10:01:57 INFO [USER_ACTIVITY] user=daniel.king@tufin.com action=call_started call_id=c1006
+2025-07-28 10:01:59 INFO [FILE_TRANSFER] user=sarah.jones@tufin.com file=training_videos.zip size=60MB duration=55s **PERFORMANCE_CRITICAL: File transfer extremely slow**
+2025-07-28 10:02:01 INFO [USER_ACTIVITY] user=olivia.davis@tufin.com action=message channel=devs msg_len=25
+2025-07-28 10:02:03 INFO [FILE_TRANSFER] user=michael@tufin.com file=small_update.txt size=0.1MB duration=0.6s
+2025-07-28 10:02:05 INFO [USER_ACTIVITY] user=alice.smith@tufin.com action=call_ended call_id=c1006 duration=28s **WARNING: Long call duration**
+2025-07-28 10:02:07 INFO [FILE_TRANSFER] user=robert.green@tufin.com file=new_client_proposal.pptx size=15MB duration=19s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:02:09 INFO [USER_ACTIVITY] user=john.doe@tufin.com action=message channel=support msg_len=130
+2025-07-28 10:02:11 INFO [FILE_TRANSFER] user=emily.brown@tufin.com file=server_logs.zip size=45MB duration=42s **PERFORMANCE_CRITICAL: File transfer extremely slow**
+2025-07-28 10:02:13 INFO [USER_ACTIVITY] user=sophia.white@tufin.com action=call_started call_id=c1007
+2025-07-28 10:02:15 INFO [FILE_TRANSFER] user=chris.taylor@tufin.com file=quarterly_earnings.xlsx size=7MB duration=9s
+2025-07-28 10:02:17 INFO [USER_ACTIVITY] user=david.lee@tufin.com action=message channel=general msg_len=50
+2025-07-28 10:02:19 INFO [FILE_TRANSFER] user=daniel.king@tufin.com file=customer_onboarding_flow.pptx size=14MB duration=17s **PERFORMANCE_WARNING: File transfer too slow**
+2025-07-28 10:02:21 INFO [USER_ACTIVITY] user=sarah.jones@tufin.com action=call_ended call_id=c1007 duration=11s
+2025-07-28 10:02:23 INFO [FILE_TRANSFER] user=olivia.davis@tufin.com file=hr_policy.pdf size=0.7MB duration=0.9s
+2025-07-28 10:02:25 INFO [USER_ACTIVITY] user=michael@tufin.com action=message channel=sales msg_len=80
+2025-07-28 10:02:27 INFO [FILE_TRANSFER] user=alice.smith@tufin.com file=marketing_strategy.pptx size=18MB duration=24s **PERFORMANCE_CRITICAL: File transfer extremely slow**
